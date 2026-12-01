@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+.env
+.venv
+venv/
+
+# Model checkpoints
+*.safetensors
+*.bin
+*.pt
+optimizer.pt
+scheduler.pt
+rng_state.pt
+sampler.pt
+eval_info.json
+
+# Data
+*.parquet
+*.arrow
+data/
+*.jsonl
+*.jsonl.backup
+
+# Logs
+*.log
+*.pid
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Large files
+*.wav
+*.mp3
+*.mp4
+*.db
+*.sqlite
+*.sqlite3
